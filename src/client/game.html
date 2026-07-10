@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="game.css" />
+    <title>Vibe Meter</title>
+  </head>
+  <body>
+    <!-- Inline feed card: lightweight splash (Phaser runs only after expand) -->
+    <div id="inline-splash" class="inline-splash">
+      <div class="logo" aria-hidden="true">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+      <div class="content">
+        <h1 class="title">Vibe Meter</h1>
+        <p class="description">Guess the crowd. Reveal the hive.</p>
+      </div>
+      <button type="button" class="start-button" id="expand-btn">Play today's question</button>
+    </div>
+
+    <!-- Expanded game view -->
+    <div id="app">
+      <div id="game-container">
+        <div id="boot-status">Loading Vibe Meter…</div>
+      </div>
+    </div>
+
+    <script type="module" src="game.ts"></script>
+  </body>
+</html>
